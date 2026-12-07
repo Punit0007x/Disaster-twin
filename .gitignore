@@ -1,0 +1,26 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+client_secret_*.json
+
+# Large data & generated caches
+*.tif
+*.tiff
+backend/cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
